@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 2 | 0 | 5 |
+| 3 | 3 | 0 | 6 |
 <!-- stats:end -->
 
 ## Problems
@@ -18,4 +18,5 @@ My solutions to LeetCode problems.
 | 0148 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List, Two Pointers, Divide and Conquer, Sorting, Merge Sort | [C++](Medium/0148-sort-list/solution.cpp) |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
 | 0876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked List, Two Pointers | [C++](Easy/0876-middle-of-the-linked-list/solution.cpp) |
+| 1695 | [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | Medium | Array, Hash Table, Sliding Window | [C++](Medium/1695-maximum-erasure-value/solution.cpp) |
 <!-- problems:end -->
