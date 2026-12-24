@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 1 | 2 | 0 | 3 |
+| 2 | 2 | 0 | 4 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,5 +15,6 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0016 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Array, Two Pointers, Sorting | [C++](Medium/0016-3sum-closest/solution.cpp) |
 | 0148 | [Sort List](https://leetcode.com/problems/sort-list/) | Medium | Linked List, Two Pointers, Divide and Conquer, Sorting, Merge Sort | [C++](Medium/0148-sort-list/solution.cpp) |
+| 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Table, Sorting | [C++](Easy/0217-contains-duplicate/solution.cpp) |
 | 0876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked List, Two Pointers | [C++](Easy/0876-middle-of-the-linked-list/solution.cpp) |
 <!-- problems:end -->
